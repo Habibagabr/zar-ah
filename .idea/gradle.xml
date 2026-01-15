@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/core-data" />
+            <option value="$PROJECT_DIR$/core-domain" />
+            <option value="$PROJECT_DIR$/core-sync" />
+            <option value="$PROJECT_DIR$/core-ui" />
+            <option value="$PROJECT_DIR$/feature-auth" />
+            <option value="$PROJECT_DIR$/feature-auth/data" />
+            <option value="$PROJECT_DIR$/feature-auth/domain" />
+            <option value="$PROJECT_DIR$/feature-auth/ui" />
+            <option value="$PROJECT_DIR$/feature-camera" />
+            <option value="$PROJECT_DIR$/feature-camera/camera-domain-di" />
+            <option value="$PROJECT_DIR$/feature-camera/domain" />
+            <option value="$PROJECT_DIR$/feature-camera/ui" />
+            <option value="$PROJECT_DIR$/feature-cart" />
+            <option value="$PROJECT_DIR$/feature-cart/ui" />
+            <option value="$PROJECT_DIR$/feature-home" />
+            <option value="$PROJECT_DIR$/feature-home/data" />
+            <option value="$PROJECT_DIR$/feature-home/domain" />
+            <option value="$PROJECT_DIR$/feature-home/domain-di" />
+            <option value="$PROJECT_DIR$/feature-home/ui" />
+            <option value="$PROJECT_DIR$/feature-session-manager" />
+            <option value="$PROJECT_DIR$/feature-session-manager/data" />
+            <option value="$PROJECT_DIR$/feature-session-manager/domain" />
+            <option value="$PROJECT_DIR$/feature-session-manager/domain-di" />
+            <option value="$PROJECT_DIR$/feature-splash" />
+            <option value="$PROJECT_DIR$/user-db" />
+            <option value="$PROJECT_DIR$/user-db-module" />
+            <option value="$PROJECT_DIR$/user-db-usecases-module" />
+            <option value="$PROJECT_DIR$/user-db/data" />
+            <option value="$PROJECT_DIR$/user-db/domain" />
+            <option value="$PROJECT_DIR$/user-db/domain-di" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="vertical_main_padding">36dp</dimen>
+    <dimen name="welcome_topstart_round">60dp</dimen>
+    <dimen name="welcome_section_height">570dp</dimen>
+    <dimen name="welcome_width">250dp</dimen>
+    <dimen name="welcome_section_internal_padding">100dp</dimen>
+    <dimen name="welcome_section_external_padding">30dp</dimen>
+    <dimen name="title_medium_size">36sp</dimen>
+    <dimen name="small_column_padding">20dp</dimen>
+
+
+
+    <dimen name="description_corner_round">20dp</dimen>
+    <dimen name="description_internal_padding">20dp</dimen>
+    <dimen name="vertical_welcoming_screen_padding">48dp</dimen>
+    <dimen name="description_width">300dp</dimen>
+    <dimen name="title_small_size">18dp</dimen>
+    <dimen name="welcome_image_start_offset">8dp</dimen>
+    <dimen name="welcome_image_lift">120dp</dimen>
+    <dimen name="welcome_btn_start_offset">50dp</dimen>
+    <dimen name="welcome_btn_lift">50dp</dimen>
+    <dimen name="shadow_elavation">12dp</dimen>
+    <dimen name="button_corner">16dp</dimen>
+    <dimen name="side_image_size">400dp</dimen>
+    <dimen name="right_side_image_offset">115dp</dimen>
+    <dimen name="top_side_image_offset">20dp</dimen>
+    <dimen name="horizontal_main_padding">5dp</dimen>
+    <dimen name="authen_section_height">620dp</dimen>
+    <dimen name="authen_section_clip">200dp</dimen>
+    <dimen name="authen_section_column_space">15dp</dimen>
+    <dimen name="authen_lable_input_space">8dp</dimen>
+    <dimen name="authen_input_width">320dp</dimen>
+    <dimen name="authen_input_shape">20dp</dimen>
+    <dimen name="authen_section_space">10dp</dimen>
+
+    <!-- spacing between button and secondary text -->
+    <dimen name="auth_secondary_spacing">10dp</dimen>
+
+    <!-- inline text gap -->
+    <dimen name="auth_text_gap">4dp</dimen>
+
+    <!-- button sizing -->
+    <dimen name="auth_button_width">220dp</dimen>
+    <dimen name="auth_button_height">48dp</dimen>
+
+    <!-- button look -->
+    <dimen name="auth_button_corner">18dp</dimen>
+    <dimen name="auth_button_content_h_padding">24dp</dimen>
+
+    <!-- elevations -->
+    <dimen name="auth_button_elevation_default">6dp</dimen>
+    <dimen name="auth_button_elevation_pressed">8dp</dimen>
+
+
+
+</resources>

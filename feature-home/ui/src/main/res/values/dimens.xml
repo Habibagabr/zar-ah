@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="horizontal_main_padding">20dp</dimen>
+    <dimen name="vertical_main_padding">36dp</dimen>
+    <dimen name="corner_radius">22dp</dimen>
+    <dimen name="elevation_tonal">2dp</dimen>
+    <dimen name="elevation_shadow">8dp</dimen>
+    <dimen name="search_bar_padding_horizontal">18dp</dimen>
+    <dimen name="search_bar_padding_vertical">2dp</dimen>
+
+    <!-- Icon -->
+    <dimen name="search_icon_box_size">20dp</dimen>
+    <dimen name="search_icon_size">22dp</dimen>
+    <dimen name="search_icon_spacing">12dp</dimen>
+
+    <!-- Text -->
+    <dimen name="search_text_size">16sp</dimen>
+    <dimen name="small_column_padding">20dp</dimen>
+    <dimen name="small_padding">5dp</dimen>
+
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="plant_image_size">80dp</dimen>
+    <dimen name="image_corner_radius">12dp</dimen>
+    <dimen name="medium_padding">8dp</dimen>
+    <dimen name="icon_size">20dp</dimen>
+    <dimen name="icon_size_small">14dp</dimen>
+    <dimen name="price_corner_radius">8dp</dimen>
+    <dimen name="price_padding_horizontal">8dp</dimen>
+    <dimen name="price_padding_vertical">4dp</dimen>
+    <dimen name="nearest_shop_card_width">300dp</dimen>
+    <dimen name="plant_image_size_large">50dp</dimen>
+    <dimen name="image_overflow_offset">50dp</dimen>
+    <dimen name="price_tag_offset_x">30dp</dimen>
+    <dimen name="top_padding">15dp</dimen>
+    <dimen name="heading_text_size">18dp</dimen>
+    <!-- Card dimensions -->
+    <dimen name="shop_item_width">285dp</dimen>
+    <dimen name="shop_item_corner_radius">20dp</dimen>
+    <dimen name="shop_item_padding">16dp</dimen>
+
+    <!-- Plant image -->
+    <dimen name="plant_image_width">90dp</dimen>
+    <dimen name="plant_image_height">130dp</dimen>
+
+    <!-- Cart icon -->
+    <dimen name="cart_icon_size">32dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="vertical_spacing">10dp</dimen>
+    <dimen name="color_circle_size">20dp</dimen>
+    <dimen name="color_row_height">40dp</dimen>
+    <dimen name="gps_icon_size">20dp</dimen>
+     <!-- Heights -->
+        <dimen name="categorical_section_height">350dp</dimen>
+        <dimen name="category_item_width">150dp</dimen>
+        <dimen name="category_item_height">200dp</dimen>
+        <dimen name="category_item_image_size">120dp</dimen>
+        <dimen name="category_item_image_offset_y">-40dp</dimen>
+        <dimen name="category_item_text_offset_y">-20dp</dimen>
+
+        <!-- Paddings -->
+        <dimen name="category_item_padding_top">24dp</dimen>
+        <dimen name="category_item_padding_horizontal">5dp</dimen>
+        <dimen name="category_panel_padding_top">24dp</dimen>
+        <dimen name="box_padding">4dp</dimen>
+
+        <!-- Spacing -->
+        <dimen name="category_panel_spacing">8dp</dimen>
+
+        <!-- Elevations -->
+        <dimen name="category_box_elevation">6dp</dimen>
+
+        <!-- Category Sizes -->
+        <dimen name="unselected_category_width">140dp</dimen>
+        <dimen name="unselected_category_height">40dp</dimen>
+        <dimen name="selected_category_width">160dp</dimen>
+        <dimen name="selected_category_height">40dp</dimen>
+
+        <!-- Text Sizes -->
+        <dimen name="plant_name_text_size">16sp</dimen>
+        <dimen name="more_details_text_size">14sp</dimen>
+        <dimen name="unselected_category_text_size">16sp</dimen>
+        <dimen name="selected_category_text_size">18sp</dimen>
+    <dimen name="color_row_width">60.dp</dimen>
+</resources>
+
+
+
+

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_bar_placeholder">search for more plants</string>
+    <string name="search_placeholder">Start growing — search anything</string>
+    <string name="search_icon_desc">Search</string>
+    <string name="random_text">Nature’s Daily Whisper</string>
+    <string name="know_more">Know More</string>
+    <string name="nearest_shops_heading">Find Your Nearest Garden Haven</string>
+    <string name="categorical_plants_heading">Your Perfect Plant Match</string>
+
+</resources>

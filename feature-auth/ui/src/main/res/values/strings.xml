@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcoming">Welcome to Zar\'ah</string>
+    <string name="app_name">ZAR\'AH</string>
+    <string name="app_description1">Discover nearby plant shops</string>
+    <string name="app_description2">Get expert care tip </string>
+    <string name="app_description3">Preview your new plant in your space</string>
+    <string name="app_description4">Grow with your smart plant companion</string>
+    <string name="get_started">Get Started</string>
+    <string name="signup_header">Sign up</string>
+    <string name="user_name">user name</string>
+    <string name="user_name_placeholder">Enter user name</string>
+    <string name="email">Email</string>
+    <string name="email_placeholder">Enter your Email</string>
+    <string name="password">Password</string>
+    <string name="password_placeholder">Enter available password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="confirm_password_placeholder">"re-enter your password "</string>
+    <string name="login_header">Log in</string>
+    <string name="auth_sign_up">Sign up</string>
+    <string name="auth_sign_in">Sign in</string>
+    <string name="auth_send_reset_link">Send reset link</string>
+
+    <string name="auth_already_have_account_prefix">Already have an account ?</string>
+    <string name="auth_dont_have_account_prefix">Don’t have an account ?</string>
+    <string name="auth_back_to_prefix">Back to</string>
+
+    <string name="auth_action_sign_in">Log In</string>
+    <string name="auth_action_sign_up">Sign up</string>
+    <string name="forgot_password">"Forget Password ? "</string>
+    <string name="login_error">Password or Email is incorrect , please check them again</string>
+
+</resources>

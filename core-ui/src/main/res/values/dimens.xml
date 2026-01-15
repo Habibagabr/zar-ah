@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="vertical_main_padding">36dp</dimen>
+    <dimen name="horizontal_main_padding">20dp</dimen>
+    <dimen name="small_column_padding">5dp</dimen>
+    <dimen name="title_medium_size">48sp</dimen>
+    <dimen name="logo_padding">25dp</dimen>
+    <dimen name="logo_top_padding">20dp</dimen>
+    <dimen name="logo_image_start_padding">113dp</dimen>
+    <dimen name="logo_image_top_padding">36dp</dimen>
+    <dimen name="logo_image_size">64dp</dimen>
+    <dimen name="logo_image_rotation">12dp</dimen>
+    <dimen name="user_image_size">40dp</dimen>
+    <dimen name="elevation_shadow">8dp</dimen>
+    <dimen name="nav_bar_corner">20dp</dimen>
+
+
+</resources>
